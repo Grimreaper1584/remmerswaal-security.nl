@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remmerswaal Security — Cybersecurity voor het MKB</title>
+<meta name="description" content="Onafhankelijke kwetsbaarhedenscans voor het MKB, met een rapport in gewone taal. Roosendaal, West-Brabant en landelijk op afstand.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap');
+@font-face{font-family:'Clash Grotesk';src:url('./fonts/ClashGrotesk-Variable.woff2') format('woff2');font-weight:200 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url('./fonts/Switzer-Variable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+body{margin:0}
+*{box-sizing:border-box}
+.wrap{max-width:1240px;margin:0 auto;padding:0 48px}
+h1,h2,h3{font-family:'Clash Grotesk',sans-serif;margin:0;letter-spacing:-.02em;line-height:1.05}
+p{margin:0}
+a{text-decoration:none;color:inherit}
+.mono{font-family:'IBM Plex Mono',monospace}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:'Clash Grotesk',sans-serif;font-weight:600;font-size:15px;padding:13px 22px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:transform .12s ease,background .15s ease,border-color .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btnP{background:#3B82F6;color:#fff}
+.btnP:hover{background:#5A97FF}
+.btnG{background:transparent;color:#EAF0FB;border-color:#27384F}
+.btnG:hover{border-color:#27E3A4;color:#27E3A4}
+.navlink{font-size:15px;color:#A8B6CE;transition:color .15s ease}
+.navlink:hover{color:#fff}
+.card{background:#101A2D;border:1px solid #1C2940;border-radius:16px}
+.chip{font-family:'IBM Plex Mono',monospace;font-size:12px;padding:3px 9px;border-radius:6px;font-weight:500}
+@media(max-width:820px){.wrap{padding:0 24px}}
+</style>
+</head>
+<body>
+<div style="font-family:'Switzer',sans-serif;background:#070B16;color:#EAF0FB;width:100%;overflow:hidden">
+
+<!-- NAV -->
+<header style="width:100%;border-bottom:1px solid #121D30;background:rgba(7,11,22,.9)">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;height:74px">
+    <a href="#top" style="display:flex;align-items:center;gap:11px">
+      <span aria-hidden="true" style="width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#3B82F6,#27E3A4);display:inline-flex;align-items:center;justify-content:center">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.5-8 11-4.6-2.5-8-6-8-11V5l8-3z" stroke="#070B16" stroke-width="2.2" stroke-linejoin="round"/></svg>
+      </span>
+      <span style="font-family:'Clash Grotesk',sans-serif;font-weight:700;font-size:18px">Remmerswaal<span style="color:#27E3A4"> Security</span></span>
+    </a>
+    <nav style="display:flex;align-items:center;gap:28px;flex-wrap:wrap">
+      <a class="navlink" href="#fouten">Over ons</a>
+      <a class="navlink" href="#partner">Partners</a>
+      <a class="navlink" href="#pakketten">Pakketten</a>
+      <a class="navlink" href="#werkwijze">Werkwijze</a>
+      <a class="navlink" href="#contact">Contact</a>
+      <a class="btn btnP" href="#contact">Vrijblijvend gesprek</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="top" style="width:100%;position:relative;background:radial-gradient(1100px 520px at 78% -8%,rgba(59,130,246,.16),transparent 60%),radial-gradient(760px 420px at 6% 12%,rgba(39,227,164,.08),transparent 55%),#070B16">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:92px;padding-bottom:96px">
+    <div style="flex:999 1 500px;min-width:0">
+      <span class="chip" style="background:rgba(39,227,164,.12);color:#27E3A4;border:1px solid rgba(39,227,164,.3)">● CYBERSECURITY VOOR HET MKB</span>
+      <h1 style="font-size:58px;margin:22px 0 0;font-weight:700">Zie je bedrijf zoals een <span style="color:#3B82F6">aanvaller</span> dat ziet.<br>Vóórdat een aanvaller dat doet.</h1>
+      <p style="font-size:19px;line-height:1.55;color:#AAB7CE;margin-top:22px;max-width:560px">Een onafhankelijke kwetsbaarhedenscan van je systemen en website, met een rapport in gewone taal. Geen jargon, geen angstverkoop. Gewoon weten waar je staat en wat als eerste moet.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:34px">
+        <a class="btn btnP" href="#contact">Plan een vrijblijvend gesprek</a>
+        <a class="btn btnG" href="#rapport">Bekijk een voorbeeldrapport →</a>
+      </div>
+      <div style="display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:#7E8DA8;font-size:14px">
+        <span>✓ AVG-conform verwerkt</span>
+        <span>✓ Roosendaal &amp; West-Brabant</span>
+        <span>✓ Landelijk op afstand</span>
+      </div>
+    </div>
+
+    <div style="flex:1 1 380px;min-width:0">
+      <div class="card" style="overflow:hidden;box-shadow:0 30px 70px -40px rgba(0,0,0,.8)">
+        <div style="display:flex;align-items:center;gap:8px;padding:13px 16px;border-bottom:1px solid #1C2940;background:#0C1322">
+          <span aria-hidden="true" style="width:11px;height:11px;border-radius:50%;background:#ED6A5E"></span>
+          <span aria-hidden="true" style="width:11px;height:11px;border-radius:50%;background:#F4C04E"></span>
+          <span aria-hidden="true" style="width:11px;height:11px;border-radius:50%;background:#59C98B"></span>
+          <span class="mono" style="font-size:12px;color:#6E7D97;margin-left:8px">scan — voorbeeld-webshop.nl</span>
+        </div>
+        <div class="mono" style="padding:18px 18px 22px;font-size:13px;line-height:1.9;color:#9FB0CC">
+          <div style="color:#27E3A4">$ greenbone-scan --full voorbeeld-webshop.nl</div>
+          <div>[+] poorten gescand .......... <span style="color:#cfe">412</span></div>
+          <div>[+] diensten herkend ......... <span style="color:#cfe">18</span></div>
+          <div style="margin-top:10px;color:#6E7D97">bevindingen</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px"><span>TLS 1.0 nog actief</span><span class="chip" style="background:rgba(237,106,94,.16);color:#FF9A8F">KRITIEK</span></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px"><span>DMARC ontbreekt</span><span class="chip" style="background:rgba(244,192,78,.16);color:#F7CE6B">HOOG</span></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px"><span>Verouderde CMS-plugin</span><span class="chip" style="background:rgba(244,192,78,.16);color:#F7CE6B">HOOG</span></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px"><span>Directory listing aan</span><span class="chip" style="background:rgba(96,165,250,.16);color:#8FC0FF">MIDDEL</span></div>
+          <div style="margin-top:12px;color:#27E3A4">✓ rapport gegenereerd — 1 pagina samenvatting</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<section style="width:100%;background:#0C1322;border-top:1px solid #121D30;border-bottom:1px solid #121D30">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;padding:40px 48px">
+    <div style="flex:1 1 220px"><div style="font-family:'Clash Grotesk',sans-serif;font-size:42px;font-weight:700;color:#27E3A4">26%</div><p style="color:#8A99B5;margin-top:6px;font-size:15px">van het MKB heeft een formeel incident response plan — tegenover 49% bij grote bedrijven.</p></div>
+    <div style="flex:1 1 220px"><div style="font-family:'Clash Grotesk',sans-serif;font-size:42px;font-weight:700;color:#3B82F6">43%</div><p style="color:#8A99B5;margin-top:6px;font-size:15px">heeft zo'n plan nog nooit geoefend. Op het moment zelf telt elke minuut.</p></div>
+    <div style="flex:1 1 220px"><div style="font-family:'Clash Grotesk',sans-serif;font-size:42px;font-weight:700;color:#EAF0FB">&lt;25</div><p style="color:#8A99B5;margin-top:6px;font-size:15px">medewerkers? Dan ben je nét groot genoeg om interessant te zijn, en nét klein genoeg zonder securityteam.</p></div>
+    <div style="flex:1 1 200px;align-self:center"><p class="mono" style="font-size:12px;color:#5E6D88">bron: ABN AMRO MKB-onderzoek, juni 2026</p></div>
+  </div>
+</section>
+
+<!-- FOUTEN -->
+<section id="fouten" style="width:100%;padding:92px 0">
+  <div class="wrap">
+    <h2 style="font-size:38px;font-weight:700">Wat we het vaakst vinden</h2>
+    <p style="color:#9AA8C2;font-size:18px;margin-top:14px;max-width:620px">Stuk voor stuk eenvoudig te herstellen, zodra je weet dat ze er zijn. Daar begint het.</p>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px">
+      <div class="card" style="padding:26px"><div class="mono" style="color:#27E3A4;font-size:13px">01</div><h3 style="font-size:19px;margin-top:12px">Remote Desktop open</h3><p style="color:#8A99B5;margin-top:8px;font-size:15px;line-height:1.5">RDP rechtstreeks aan het internet: de meest misbruikte ingang voor ransomware.</p></div>
+      <div class="card" style="padding:26px"><div class="mono" style="color:#27E3A4;font-size:13px">02</div><h3 style="font-size:19px;margin-top:12px">Verouderde website-software</h3><p style="color:#8A99B5;margin-top:8px;font-size:15px;line-height:1.5">Oude CMS-versies en plugins met bekende, publiek gedocumenteerde lekken.</p></div>
+      <div class="card" style="padding:26px"><div class="mono" style="color:#27E3A4;font-size:13px">03</div><h3 style="font-size:19px;margin-top:12px">Geen DMARC-record</h3><p style="color:#8A99B5;margin-top:8px;font-size:15px;line-height:1.5">Je domein is te misbruiken om namens jou phishingmail te versturen.</p></div>
+      <div class="card" style="padding:26px"><div class="mono" style="color:#27E3A4;font-size:13px">04</div><h3 style="font-size:19px;margin-top:12px">Verouderde mailversleuteling</h3><p style="color:#8A99B5;margin-top:8px;font-size:15px;line-height:1.5">Zwakke TLS op de mailserver: gevoelige berichten zijn af te luisteren.</p></div>
+      <div class="card" style="padding:26px"><div class="mono" style="color:#27E3A4;font-size:13px">05</div><h3 style="font-size:19px;margin-top:12px">Geen response plan</h3><p style="color:#8A99B5;margin-top:8px;font-size:15px;line-height:1.5">Als het misgaat is er geen draaiboek. Dan verlies je kostbare tijd.</p></div>
+      <div class="card" style="padding:26px;background:linear-gradient(135deg,rgba(59,130,246,.14),rgba(39,227,164,.08));border-color:#27384F;display:flex;flex-direction:column;justify-content:center"><h3 style="font-size:19px">Benieuwd wat wij bij jou vinden?</h3><a href="#contact" style="color:#27E3A4;font-weight:600;margin-top:10px;display:inline-block">Vraag de Preparedness Scan aan →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAKKETTEN -->
+<section id="pakketten" style="width:100%;padding:0 0 92px">
+  <div class="wrap">
+    <h2 style="font-size:38px;font-weight:700">Pakketten</h2>
+    <p style="color:#9AA8C2;font-size:18px;margin-top:14px;max-width:640px">Begin met een eenmalige scan, of laat je doorlopend in de gaten houden. Alle prijzen excl. btw.</p>
+
+    <div class="mono" style="color:#5E6D88;font-size:13px;letter-spacing:.16em;margin-top:44px">EENMALIG</div>
+    <div style="height:1px;background:#1C2940;margin-top:12px"></div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px">
+      <div class="card" style="padding:28px;display:flex;flex-direction:column">
+        <div class="mono" style="color:#6E7D97;font-size:12px;letter-spacing:.12em">INSTAP</div>
+        <h3 style="font-size:21px;margin-top:12px">Quickscan</h3>
+        <p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Snel zicht op je grootste externe risico's.</p>
+        <div style="font-family:'Clash Grotesk',sans-serif;font-size:34px;font-weight:700;color:#3B82F6;margin-top:18px">€395</div>
+        <div class="mono" style="color:#6E7D97;font-size:12px;margin-top:4px">introductieprijs, eenmalig</div>
+        <div style="height:1px;background:#1C2940;margin:18px 0"></div>
+        <ul style="list-style:none;padding:0;margin:0;color:#9AA8C2;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:12px;flex:1">
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Externe vulnerability scan van alle publieke IP's en domeinen</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Top 5 kritieke risico's, in begrijpelijke taal</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Eén pagina met concrete actiepunten, geen 50-pagina rapport</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>15 minuten belafspraak om de resultaten toe te lichten</span></li>
+        </ul>
+        <a href="#contact" style="color:#27E3A4;font-weight:600;margin-top:22px;display:inline-block">Vrijblijvend gesprek →</a>
+      </div>
+      <div class="card" style="padding:28px;display:flex;flex-direction:column;border-color:#27384F">
+        <div class="mono" style="color:#6E7D97;font-size:12px;letter-spacing:.12em">COMPLEET</div>
+        <h3 style="font-size:21px;margin-top:12px">Complete Assessment</h3>
+        <p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Volledig beeld van je aanvalsvlak, van buiten én van binnen.</p>
+        <div style="font-family:'Clash Grotesk',sans-serif;font-size:34px;font-weight:700;color:#3B82F6;margin-top:18px">€1.295</div>
+        <div class="mono" style="color:#6E7D97;font-size:12px;margin-top:4px">introductieprijs, eenmalig</div>
+        <div style="height:1px;background:#1C2940;margin:18px 0"></div>
+        <ul style="list-style:none;padding:0;margin:0;color:#9AA8C2;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:12px;flex:1">
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Alles uit de Quickscan</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Interne netwerkscan (via VPN of on-site)</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Geautomatiseerde webapplicatie-check van max. 3 applicaties (geen pentest)</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Uitgebreid rapport met CVSS-scores en herstelstappen</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Adviesgesprek van 1,5 uur</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>30 dagen nacontrole per e-mail</span></li>
+        </ul>
+        <a href="#contact" style="color:#27E3A4;font-weight:600;margin-top:22px;display:inline-block">Vrijblijvend gesprek →</a>
+      </div>
+      <div class="card" style="padding:28px;display:flex;flex-direction:column">
+        <div class="mono" style="color:#6E7D97;font-size:12px;letter-spacing:.12em">VOORBEREIDING</div>
+        <h3 style="font-size:21px;margin-top:12px">Preparedness Scan</h3>
+        <p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Weten wat je doet in de eerste uren van een incident.</p>
+        <div style="font-family:'Clash Grotesk',sans-serif;font-size:34px;font-weight:700;color:#3B82F6;margin-top:18px">€995</div>
+        <div class="mono" style="color:#6E7D97;font-size:12px;margin-top:4px">eenmalig</div>
+        <div style="height:1px;background:#1C2940;margin:18px 0"></div>
+        <ul style="list-style:none;padding:0;margin:0;color:#9AA8C2;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:12px;flex:1">
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Incident Response Plan op maat</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Contactlijst: verzekeraar, advocaat, IT-leverancier</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Backup-check</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Playbook voor veelvoorkomende scenario's</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Doorloop van 1 uur: een aanval naspelen op papier</span></li>
+        </ul>
+        <a href="#contact" style="color:#27E3A4;font-weight:600;margin-top:22px;display:inline-block">Vrijblijvend gesprek →</a>
+      </div>
+    </div>
+
+    <div class="mono" style="color:#5E6D88;font-size:13px;letter-spacing:.16em;margin-top:52px">DOORLOPEND · PER MAAND</div>
+    <div style="height:1px;background:#1C2940;margin-top:12px"></div>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px">
+      <div class="card" style="padding:28px;display:flex;flex-direction:column">
+        <div class="mono" style="color:#6E7D97;font-size:12px;letter-spacing:.12em">MONITORING</div>
+        <h3 style="font-size:21px;margin-top:12px">Basis</h3>
+        <p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Kwetsbaarheden gesignaleerd voordat ze een probleem worden.</p>
+        <div style="font-family:'Clash Grotesk',sans-serif;font-size:34px;font-weight:700;color:#3B82F6;margin-top:18px">€249<span style="font-size:15px;color:#7E8DA8;font-weight:500"> /mnd</span></div>
+        <div class="mono" style="color:#6E7D97;font-size:12px;margin-top:4px">excl. btw · opzegbaar per kwartaal</div>
+        <div style="height:1px;background:#1C2940;margin:18px 0"></div>
+        <ul style="list-style:none;padding:0;margin:0;color:#9AA8C2;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:12px;flex:1">
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Maandelijkse externe vulnerability scan</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Kwartaalrapportage met trends</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Melding bij kritieke kwetsbaarheden binnen 1 werkdag</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Toegang tot beveiligde portal</span></li>
+        </ul>
+        <a href="#contact" style="color:#27E3A4;font-weight:600;margin-top:22px;display:inline-block">Vrijblijvend gesprek →</a>
+      </div>
+      <div class="card" style="padding:28px;display:flex;flex-direction:column">
+        <div class="mono" style="color:#6E7D97;font-size:12px;letter-spacing:.12em">MONITORING</div>
+        <h3 style="font-size:21px;margin-top:12px">Pro</h3>
+        <p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Doorlopend zicht, met ruimte voor advies wanneer nodig.</p>
+        <div style="font-family:'Clash Grotesk',sans-serif;font-size:34px;font-weight:700;color:#3B82F6;margin-top:18px">€495<span style="font-size:15px;color:#7E8DA8;font-weight:500"> /mnd</span></div>
+        <div class="mono" style="color:#6E7D97;font-size:12px;margin-top:4px">excl. btw · opzegbaar per kwartaal</div>
+        <div style="height:1px;background:#1C2940;margin:18px 0"></div>
+        <ul style="list-style:none;padding:0;margin:0;color:#9AA8C2;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:12px;flex:1">
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Alles uit Basis</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Interne netwerkscan per kwartaal, inbegrepen in de maandprijs</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>E-mailadvies: fair use, tot 2 uur per maand, reactie binnen 1 werkdag</span></li>
+          <li style="display:flex;gap:9px"><span style="color:#27E3A4">→</span><span>Maandelijkse 15-minuten check-in (telefoon/Teams)</span></li>
+        </ul>
+        <a href="#contact" style="color:#27E3A4;font-weight:600;margin-top:22px;display:inline-block">Vrijblijvend gesprek →</a>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:28px">
+      <div class="card" style="padding:17px 24px;background:#0C1322;font-size:15px"><strong>Monitoring na een assessment?</strong> <span style="color:#9AA8C2">De eerste maand is gratis.</span></div>
+      <div class="card" style="padding:17px 24px;background:#0C1322;font-size:15px"><strong>Tarieven gelden voor organisaties tot 25 medewerkers.</strong> <span style="color:#9AA8C2">Groter? <a href="#contact" style="color:#27E3A4">Neem contact op</a> voor maatwerk.</span></div>
+      <div class="card" style="padding:17px 24px;background:#0C1322;font-size:15px"><strong>Benieuwd hoe zo'n rapport eruitziet?</strong> <span style="color:#9AA8C2"><a href="#rapport" style="color:#27E3A4">Bekijk een voorbeeldrapport</a> met fictieve bevindingen, in dezelfde opzet als wat je zelf zou ontvangen. →</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WERKWIJZE -->
+<section id="werkwijze" style="width:100%;padding:90px 0;background:#0A0F1C;border-top:1px solid #121D30;border-bottom:1px solid #121D30">
+  <div class="wrap">
+    <h2 style="font-size:38px;font-weight:700">Zo werken we</h2>
+    <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:40px">
+      <div><div class="mono" style="color:#27E3A4;font-size:14px">STAP 1</div><h3 style="font-size:17px;margin-top:10px">Kennismaking</h3><p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Vrijblijvend gesprek over je situatie.</p></div>
+      <div><div class="mono" style="color:#27E3A4;font-size:14px">STAP 2</div><h3 style="font-size:17px;margin-top:10px">Afspraken</h3><p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Opdracht &amp; verwerkersovereenkomst op papier.</p></div>
+      <div><div class="mono" style="color:#27E3A4;font-size:14px">STAP 3</div><h3 style="font-size:17px;margin-top:10px">Scan &amp; analyse</h3><p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Scan plus handmatige controle van elke bevinding.</p></div>
+      <div><div class="mono" style="color:#27E3A4;font-size:14px">STAP 4</div><h3 style="font-size:17px;margin-top:10px">Rapport &amp; advies</h3><p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Rapport in gewone taal, met een adviesgesprek.</p></div>
+      <div><div class="mono" style="color:#27E3A4;font-size:14px">STAP 5</div><h3 style="font-size:17px;margin-top:10px">Nacontrole</h3><p style="color:#8A99B5;font-size:14px;margin-top:8px;line-height:1.5">Hercontrole of doorlopende monitoring.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIALISATIE + OPRICHTER -->
+<section style="width:100%;padding:92px 0">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px">
+    <div style="flex:1 1 380px;min-width:0" id="rapport">
+      <span class="chip" style="background:rgba(96,165,250,.12);color:#8FC0FF;border:1px solid rgba(96,165,250,.28)">VERTROUWELIJKE BEROEPEN</span>
+      <h2 style="font-size:32px;font-weight:700;margin-top:18px">Voor advocaten, accountants en notarissen</h2>
+      <p style="color:#9AA8C2;font-size:17px;line-height:1.6;margin-top:16px">Geheimhoudingsplicht, gevoelige dossiers en klanten die aantoonbare zorgvuldigheid verwachten. Precies waar een onafhankelijke scan en een helder rapport het verschil maken.</p>
+    </div>
+    <div style="flex:1 1 380px;min-width:0" class="card" style="padding:32px">
+      <h3 style="font-size:22px">Over de oprichter</h3>
+      <p style="color:#9AA8C2;font-size:16px;line-height:1.65;margin-top:14px">Robin Remmerswaal werkt in vulnerability management en kwam uit een 24/7 operations center en overheids-IT. Hij werkt met Tenable, Greenbone/OpenVAS, Linux en containers, en vertaalt techniek naar begrijpelijk advies.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+        <span class="chip" style="background:#101A2D;border:1px solid #1C2940;color:#9FB0CC">Tenable</span>
+        <span class="chip" style="background:#101A2D;border:1px solid #1C2940;color:#9FB0CC">Greenbone / OpenVAS</span>
+        <span class="chip" style="background:#101A2D;border:1px solid #1C2940;color:#9FB0CC">Linux</span>
+        <span class="chip" style="background:#101A2D;border:1px solid #1C2940;color:#9FB0CC">Containers</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNER -->
+<section id="partner" style="width:100%;padding:0 0 92px">
+  <div class="wrap">
+    <div class="card" style="padding:44px;background:linear-gradient(120deg,#0C1322,rgba(59,130,246,.1));display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+      <div style="max-width:620px"><h2 style="font-size:30px;font-weight:700">Partnerprogramma voor IT-dienstverleners</h2><p style="color:#9AA8C2;font-size:17px;line-height:1.6;margin-top:12px">Doe je zelf geen security? Verwijs je klanten door en ontvang commissie. Jij houdt de relatie, wij leveren de scan en het rapport.</p></div>
+      <a class="btn btnG" href="#contact">Word partner</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA + FOOTER -->
+<section id="contact" style="width:100%;background:radial-gradient(760px 380px at 50% 0%,rgba(39,227,164,.12),transparent 60%),#0A0F1C;border-top:1px solid #121D30">
+  <div class="wrap" style="text-align:center;padding:84px 48px">
+    <h2 style="font-size:40px;font-weight:700;max-width:720px;margin:0 auto">Weet binnen twee weken waar je staat.</h2>
+    <p style="color:#9AA8C2;font-size:18px;margin-top:16px">Een vrijblijvend gesprek van 20 minuten. Geen verplichtingen, geen verkooppraat.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px">
+      <a class="btn btnP" href="#contact">Plan een gesprek</a>
+      <a class="btn btnG" href="#rapport">Bekijk voorbeeldrapport</a>
+    </div>
+  </div>
+  <div style="border-top:1px solid #121D30">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:26px 48px;color:#6E7D97;font-size:14px">
+      <span style="font-family:'Clash Grotesk',sans-serif;font-weight:700;color:#EAF0FB">Remmerswaal Security</span>
+      <div style="display:flex;gap:22px;flex-wrap:wrap">
+        <a class="navlink" href="#">Privacyverklaring</a>
+        <a class="navlink" href="#">Algemene voorwaarden</a>
+        <a class="navlink" href="#contact">Contact</a>
+      </div>
+      <span class="mono" style="font-size:12px">Roosendaal · West-Brabant · NL</span>
+    </div>
+  </div>
+</section>
+
+</div>
+</body>
+</html>
