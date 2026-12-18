@@ -4,39 +4,38 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Voorbeeldrapport: externe security scan | Remmerswaal Security</title>
-<meta name="description" content="Een voorbeeldrapport van een externe vulnerability scan, met fictieve bevindingen, in dezelfde opzet als wat u van Remmerswaal Security zou ontvangen." />
-<meta property="og:title" content="Voorbeeldrapport: externe security scan | Remmerswaal Security" />
-<meta property="og:description" content="Een voorbeeldrapport van een externe vulnerability scan, met fictieve bevindingen, in dezelfde opzet als wat u zou ontvangen." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://remmerswaal-security.nl/voorbeeldrapport.html" />
-<meta property="og:locale" content="nl_NL" />
-<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="description" content="Een voorbeeldrapport van een externe vulnerability scan, met fictieve bevindingen, in dezelfde opzet als wat je van Remmerswaal Security zou ontvangen." />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
+  @font-face{font-family:'Clash Grotesk';src:url('./fonts/ClashGrotesk-Variable.woff2') format('woff2');font-weight:200 700;font-style:normal;font-display:swap}
+  @font-face{font-family:'Switzer';src:url('./fonts/Switzer-Variable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --black:   #0a0c0f;
-    --panel:   #111418;
-    --panel2:  #15191e;
-    --border:  #1e2329;
-    --muted:   #565f68;
-    --text:    #c8cdd4;
-    --white:   #eef0f3;
-    --accent:  #00c2ff;
-    --accent2: #0077cc;
-    --crit:    #ff3b3b;
-    --high:    #ff8a3b;
-    --med:     #ffcf3b;
-    --low:     #4bd97a;
+    --bg:      #070B16;
+    --panel:   #101A2D;
+    --panel2:  #0C1322;
+    --border:  #1C2940;
+    --muted:   #7E8DA8;
+    --text:    #C6D2E6;
+    --white:   #EAF0FB;
+    --blue:    #3B82F6;
+    --mint:    #27E3A4;
+    --crit:    #FF8F84;
+    --high:    #F7CE6B;
+    --med:     #8FC0FF;
+    --low:     #27E3A4;
+    --head: 'Clash Grotesk', sans-serif;
+    --sans: 'Switzer', sans-serif;
     --mono: 'IBM Plex Mono', monospace;
-    --sans: 'Inter', sans-serif;
   }
 
   body {
-    background: var(--black);
+    background: var(--bg);
     color: var(--text);
     font-family: var(--sans);
     font-size: 16px;
@@ -44,7 +43,6 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  /* ── TOP BANNER: sample notice ── */
   .sample-banner {
     background: var(--panel2);
     border-bottom: 1px solid var(--border);
@@ -52,215 +50,138 @@
     text-align: center;
     font-family: var(--mono);
     font-size: 0.78rem;
-    color: var(--accent);
+    color: var(--mint);
     letter-spacing: 0.03em;
   }
   .sample-banner strong { color: var(--white); }
-  .sample-banner a { color: var(--accent); text-decoration: underline; }
+  .sample-banner a { color: var(--mint); text-decoration: underline; }
 
-  .wrap { max-width: 880px; margin: 0 auto; padding: 0 2rem; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 2rem; }
 
-  /* ── REPORT HEADER ── */
-  .report-header {
-    padding: 3.5rem 0 2.5rem;
-    border-bottom: 1px solid var(--border);
-  }
+  .report-header { padding: 3.5rem 0 2.5rem; border-bottom: 1px solid var(--border); }
   .report-eyebrow {
-    font-family: var(--mono);
-    font-size: 0.7rem;
-    color: var(--accent);
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    margin-bottom: 1.2rem;
+    font-family: var(--mono); font-size: 0.72rem; color: var(--mint);
+    letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 1.2rem;
     display: flex; align-items: center; gap: 0.6rem;
   }
-  .report-eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--accent); }
+  .report-eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--mint); }
   .report-title {
-    font-family: var(--mono);
-    font-size: clamp(1.6rem, 4vw, 2.3rem);
-    font-weight: 600;
-    color: var(--white);
-    letter-spacing: -0.01em;
-    margin-bottom: 0.5rem;
+    font-family: var(--head); font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700; color: var(--white); letter-spacing: -0.02em; margin-bottom: 0.5rem;
   }
-  .report-sub { color: var(--muted); font-size: 0.95rem; }
+  .report-sub { color: var(--muted); font-size: 1rem; }
 
   .meta-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-    gap: 1.5rem;
-    margin-top: 2.5rem;
-    padding-top: 2rem;
-    border-top: 1px solid var(--border);
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1.5rem; margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--border);
   }
   .meta-item .label {
-    font-family: var(--mono);
-    font-size: 0.65rem;
-    color: var(--muted);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    margin-bottom: 0.4rem;
+    font-family: var(--mono); font-size: 0.65rem; color: var(--muted);
+    letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.4rem;
   }
-  .meta-item .value {
-    font-family: var(--mono);
-    font-size: 0.95rem;
-    color: var(--white);
-    font-weight: 500;
-  }
+  .meta-item .value { font-family: var(--mono); font-size: 0.95rem; color: var(--white); font-weight: 500; }
 
-  /* ── SUMMARY ── */
   section { padding: 3rem 0; border-bottom: 1px solid var(--border); }
   .section-label {
-    font-family: var(--mono);
-    font-size: 0.68rem;
-    color: var(--accent);
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    margin-bottom: 1rem;
+    font-family: var(--mono); font-size: 0.7rem; color: var(--mint);
+    letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 1rem;
   }
   h2 {
-    font-family: var(--mono);
-    font-size: 1.3rem;
-    font-weight: 600;
-    color: var(--white);
-    margin-bottom: 1.2rem;
-    letter-spacing: -0.01em;
+    font-family: var(--head); font-size: 1.75rem; font-weight: 700;
+    color: var(--white); margin-bottom: 1.2rem; letter-spacing: -0.02em;
   }
-  .summary-text { color: var(--text); max-width: 640px; margin-bottom: 1.8rem; }
+  .summary-text { color: var(--text); max-width: 680px; margin-bottom: 1.8rem; font-size: 1.02rem; }
   .summary-text strong { color: var(--white); font-weight: 600; }
 
   .risk-strip {
-    display: flex;
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    overflow: hidden;
+    display: flex; gap: 10px; flex-wrap: wrap;
   }
   .risk-cell {
-    flex: 1;
-    background: var(--panel);
-    padding: 1.1rem 1rem;
-    text-align: center;
+    flex: 1; min-width: 120px; background: var(--panel); border: 1px solid var(--border);
+    border-radius: 12px; padding: 1.3rem 1rem; text-align: center;
   }
-  .risk-cell .num { font-family: var(--mono); font-size: 1.5rem; font-weight: 700; }
+  .risk-cell .num { font-family: var(--head); font-size: 2rem; font-weight: 700; }
   .risk-cell .lbl { font-family: var(--mono); font-size: 0.65rem; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 0.3rem; }
   .risk-cell.crit .num { color: var(--crit); }
   .risk-cell.high .num { color: var(--high); }
   .risk-cell.med .num { color: var(--med); }
   .risk-cell.low .num { color: var(--low); }
 
-  /* ── FINDINGS ── */
   .finding {
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    margin-bottom: 1.25rem;
-    overflow: hidden;
-    background: var(--panel);
+    border: 1px solid var(--border); border-radius: 14px;
+    margin-bottom: 1.25rem; overflow: hidden; background: var(--panel);
   }
   .finding-head {
     display: flex; align-items: center; justify-content: space-between;
-    padding: 1.1rem 1.4rem;
-    border-bottom: 1px solid var(--border);
-    gap: 1rem; flex-wrap: wrap;
+    padding: 1.1rem 1.4rem; border-bottom: 1px solid var(--border); gap: 1rem; flex-wrap: wrap;
   }
-  .finding-title {
-    font-family: var(--mono);
-    font-size: 0.92rem;
-    font-weight: 600;
-    color: var(--white);
-  }
+  .finding-title { font-family: var(--head); font-size: 1.1rem; font-weight: 600; color: var(--white); }
   .sev-badge {
-    font-family: var(--mono);
-    font-size: 0.65rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 0.25rem 0.65rem;
-    border-radius: 2px;
-    white-space: nowrap;
+    font-family: var(--mono); font-size: 0.65rem; font-weight: 500;
+    letter-spacing: 0.06em; text-transform: uppercase; padding: 0.28rem 0.7rem;
+    border-radius: 6px; white-space: nowrap;
   }
-  .sev-critical { background: rgba(255,59,59,0.12); color: var(--crit); border: 1px solid rgba(255,59,59,0.3); }
-  .sev-high { background: rgba(255,138,59,0.12); color: var(--high); border: 1px solid rgba(255,138,59,0.3); }
-  .sev-medium { background: rgba(255,207,59,0.12); color: var(--med); border: 1px solid rgba(255,207,59,0.3); }
-  .sev-low { background: rgba(75,217,122,0.12); color: var(--low); border: 1px solid rgba(75,217,122,0.3); }
+  .sev-critical { background: rgba(237,106,94,0.14); color: var(--crit); border: 1px solid rgba(237,106,94,0.3); }
+  .sev-high { background: rgba(244,192,78,0.14); color: var(--high); border: 1px solid rgba(244,192,78,0.3); }
+  .sev-medium { background: rgba(96,165,250,0.14); color: var(--med); border: 1px solid rgba(96,165,250,0.3); }
+  .sev-low { background: rgba(39,227,164,0.14); color: var(--low); border: 1px solid rgba(39,227,164,0.3); }
 
   .finding-body { padding: 1.4rem; }
   .finding-meta {
     display: flex; gap: 1.5rem; flex-wrap: wrap;
-    font-family: var(--mono); font-size: 0.75rem; color: var(--muted);
-    margin-bottom: 1rem;
+    font-family: var(--mono); font-size: 0.75rem; color: var(--muted); margin-bottom: 1rem;
   }
   .finding-meta span strong { color: var(--text); }
-  .finding-desc { color: var(--text); font-size: 0.9rem; margin-bottom: 1.1rem; }
+  .finding-desc { color: var(--text); font-size: 0.95rem; margin-bottom: 1.1rem; }
+  code { font-family: var(--mono); font-size: 0.85em; background: var(--panel2); padding: 0.1rem 0.4rem; border-radius: 4px; color: var(--white); }
 
   .remediation {
-    background: var(--panel2);
-    border-left: 3px solid var(--accent);
-    border-radius: 2px;
-    padding: 0.9rem 1.1rem;
+    background: var(--panel2); border-left: 3px solid var(--mint);
+    border-radius: 6px; padding: 0.9rem 1.1rem;
   }
   .remediation .rlabel {
-    font-family: var(--mono); font-size: 0.65rem; color: var(--accent);
+    font-family: var(--mono); font-size: 0.65rem; color: var(--mint);
     letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.4rem;
   }
-  .remediation p { font-size: 0.87rem; color: var(--text); }
+  .remediation p { font-size: 0.9rem; color: var(--text); }
 
-  /* ── PRIORITY TABLE ── */
-  .prio-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+  .prio-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
   .prio-table th {
     text-align: left; font-family: var(--mono); font-size: 0.65rem;
     color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase;
     padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--border);
   }
-  .prio-table td { padding: 0.75rem 0.8rem; border-bottom: 1px solid var(--border); color: var(--text); }
+  .prio-table td { padding: 0.8rem 0.8rem; border-bottom: 1px solid var(--border); color: var(--text); }
   .prio-table tr:last-child td { border-bottom: none; }
-  .prio-tag {
-    font-family: var(--mono); font-size: 0.68rem; font-weight: 600;
-    padding: 0.2rem 0.55rem; border-radius: 2px; white-space: nowrap;
-  }
-  .prio-week { background: rgba(255,59,59,0.12); color: var(--crit); }
-  .prio-month { background: rgba(255,207,59,0.12); color: var(--med); }
-  .prio-nice { background: rgba(75,217,122,0.12); color: var(--low); }
+  .prio-tag { font-family: var(--mono); font-size: 0.68rem; font-weight: 500; padding: 0.22rem 0.6rem; border-radius: 6px; white-space: nowrap; }
+  .prio-week { background: rgba(237,106,94,0.14); color: var(--crit); }
+  .prio-month { background: rgba(244,192,78,0.14); color: var(--high); }
+  .prio-nice { background: rgba(39,227,164,0.14); color: var(--low); }
 
-  /* ── CLOSING ── */
-  .closing-note {
-    color: var(--text); font-size: 0.9rem; max-width: 640px;
-  }
+  .closing-note { color: var(--text); font-size: 0.98rem; max-width: 680px; }
   .closing-note p + p { margin-top: 0.9rem; }
+  .closing-note strong { color: var(--white); }
 
   .cta-box {
-    margin-top: 2rem;
-    border: 1px solid var(--accent);
-    border-radius: 4px;
-    padding: 1.6rem;
+    margin-top: 2rem; border: 1px solid var(--border); border-radius: 14px; padding: 1.8rem;
     display: flex; align-items: center; justify-content: space-between;
-    flex-wrap: wrap; gap: 1rem;
-    background: var(--panel);
+    flex-wrap: wrap; gap: 1rem; background: linear-gradient(120deg, var(--panel2), rgba(59,130,246,0.1));
   }
-  .cta-box p { font-size: 0.9rem; color: var(--text); }
+  .cta-box p { font-size: 0.98rem; color: var(--text); }
   .cta-box strong { color: var(--white); }
   .btn-primary {
-    font-family: var(--mono); font-size: 0.8rem; font-weight: 600;
-    background: var(--accent); color: var(--black);
-    padding: 0.7rem 1.4rem; border-radius: 2px; text-decoration: none;
-    letter-spacing: 0.03em; white-space: nowrap;
+    font-family: var(--head); font-size: 0.95rem; font-weight: 600;
+    background: var(--blue); color: #fff; padding: 0.8rem 1.5rem;
+    border-radius: 10px; text-decoration: none; white-space: nowrap;
   }
+  .btn-primary:hover { background: #5A97FF; }
 
-  footer {
-    padding: 2rem;
-    text-align: center;
-    font-family: var(--mono);
-    font-size: 0.7rem;
-    color: var(--muted);
-  }
+  footer { padding: 2rem; text-align: center; font-family: var(--mono); font-size: 0.7rem; color: var(--muted); }
 
   @media (max-width: 640px) {
     .wrap { padding: 0 1.25rem; }
     .report-header { padding: 2.5rem 0 2rem; }
     section { padding: 2.2rem 0; }
-    .risk-strip { flex-wrap: wrap; }
-    .risk-cell { flex: 1 1 40%; }
     .cta-box { flex-direction: column; align-items: flex-start; }
   }
 </style>
@@ -273,33 +194,19 @@
 
 <div class="wrap">
 
-  <!-- HEADER -->
   <div class="report-header">
     <div class="report-eyebrow">Externe Vulnerability Scan · Rapport</div>
     <h1 class="report-title">Voorbeeldbedrijf B.V.</h1>
     <div class="report-sub">Basis Externe Scan: resultaten en aanbevelingen</div>
 
     <div class="meta-grid">
-      <div class="meta-item">
-        <div class="label">Scandatum</div>
-        <div class="value">3 en 4 juli 2026</div>
-      </div>
-      <div class="meta-item">
-        <div class="label">Scope</div>
-        <div class="value">2 externe IP-adressen</div>
-      </div>
-      <div class="meta-item">
-        <div class="label">Uitgevoerd door</div>
-        <div class="value">Remmerswaal Security</div>
-      </div>
-      <div class="meta-item">
-        <div class="label">Rapport-ID</div>
-        <div class="value">RS-VOORBEELD-001</div>
-      </div>
+      <div class="meta-item"><div class="label">Scandatum</div><div class="value">3 en 4 juli 2026</div></div>
+      <div class="meta-item"><div class="label">Scope</div><div class="value">2 externe IP-adressen</div></div>
+      <div class="meta-item"><div class="label">Uitgevoerd door</div><div class="value">Remmerswaal Security</div></div>
+      <div class="meta-item"><div class="label">Rapport-ID</div><div class="value">RS-VOORBEELD-001</div></div>
     </div>
   </div>
 
-  <!-- MANAGEMENTSAMENVATTING -->
   <section>
     <div class="section-label">Managementsamenvatting</div>
     <h2>Wat ik vond, in gewone taal</h2>
@@ -321,7 +228,6 @@
     </div>
   </section>
 
-  <!-- BEVINDINGEN -->
   <section>
     <div class="section-label">Bevindingen</div>
     <h2>Wat we precies aantroffen</h2>
@@ -415,8 +321,8 @@
         </div>
         <p class="finding-desc">
           Er is geen DMARC-record ingesteld. Hierdoor is het voor kwaadwillenden relatief
-          eenvoudig om e-mails te versturen die lijken alsof ze van uw domein komen,
-          bijvoorbeeld richting klanten of leveranciers, wat het risico op phishing via uw
+          eenvoudig om e-mails te versturen die lijken alsof ze van jouw domein komen,
+          bijvoorbeeld richting klanten of leveranciers, wat het risico op phishing via jouw
           naam vergroot.
         </p>
         <div class="remediation">
@@ -447,7 +353,7 @@
           <div class="rlabel">Aanbevolen actie</div>
           <p>Schakel het tonen van de serverversie uit in de webserver-configuratie
           (bijv. <code>ServerTokens Prod</code> bij Apache, of de equivalente instelling bij
-          uw hostingpartij).</p>
+          jouw hostingpartij).</p>
         </div>
       </div>
     </div>
@@ -476,7 +382,6 @@
     </div>
   </section>
 
-  <!-- PRIORITERING -->
   <section>
     <div class="section-label">Prioritering</div>
     <h2>Wat wanneer oppakken</h2>
@@ -485,35 +390,16 @@
         <tr><th>Bevinding</th><th>Wanneer</th></tr>
       </thead>
       <tbody>
-        <tr>
-          <td>Extern bereikbare RDP-poort</td>
-          <td><span class="prio-tag prio-week">Deze week</span></td>
-        </tr>
-        <tr>
-          <td>Verouderde TLS-versie mailserver</td>
-          <td><span class="prio-tag prio-month">Deze maand</span></td>
-        </tr>
-        <tr>
-          <td>Verouderde WordPress-versie</td>
-          <td><span class="prio-tag prio-month">Deze maand</span></td>
-        </tr>
-        <tr>
-          <td>Ontbrekende DMARC-policy</td>
-          <td><span class="prio-tag prio-month">Deze maand</span></td>
-        </tr>
-        <tr>
-          <td>Serverversie zichtbaar</td>
-          <td><span class="prio-tag prio-nice">Nice-to-have</span></td>
-        </tr>
-        <tr>
-          <td>Ontbrekende security-headers</td>
-          <td><span class="prio-tag prio-nice">Nice-to-have</span></td>
-        </tr>
+        <tr><td>Extern bereikbare RDP-poort</td><td><span class="prio-tag prio-week">Deze week</span></td></tr>
+        <tr><td>Verouderde TLS-versie mailserver</td><td><span class="prio-tag prio-month">Deze maand</span></td></tr>
+        <tr><td>Verouderde WordPress-versie</td><td><span class="prio-tag prio-month">Deze maand</span></td></tr>
+        <tr><td>Ontbrekende DMARC-policy</td><td><span class="prio-tag prio-month">Deze maand</span></td></tr>
+        <tr><td>Serverversie zichtbaar</td><td><span class="prio-tag prio-nice">Nice-to-have</span></td></tr>
+        <tr><td>Ontbrekende security-headers</td><td><span class="prio-tag prio-nice">Nice-to-have</span></td></tr>
       </tbody>
     </table>
   </section>
 
-  <!-- AFSLUITING -->
   <section style="border-bottom: none;">
     <div class="section-label">Tot slot</div>
     <div class="closing-note">
@@ -525,13 +411,13 @@
       <p>
         Bij de <strong>Complete Assessment</strong> ga ik dieper: inclusief intern
         netwerk, een webapplicatie-check en een adviesgesprek waarin ik dit rapport samen
-        met u doorneem.
+        met je doorneem.
       </p>
     </div>
 
     <div class="cta-box">
-      <p>Benieuwd wat een scan van <strong>uw</strong> systemen oplevert?</p>
-      <a href="contact.html" class="btn-primary">Vrijblijvend gesprek →</a>
+      <p>Benieuwd wat een scan van <strong>jouw</strong> systemen oplevert?</p>
+      <a href="/contact.html" class="btn-primary">Vrijblijvend gesprek →</a>
     </div>
   </section>
 
