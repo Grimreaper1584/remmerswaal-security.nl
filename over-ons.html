@@ -1,119 +1,108 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Over ons | Remmerswaal Security</title>
-  <meta name="description" content="Het verhaal achter Remmerswaal Security: waarom het MKB hetzelfde securityniveau verdient als grote organisaties, zonder overhead en zonder jargon." />
-  <meta property="og:title" content="Over ons | Remmerswaal Security" />
-  <meta property="og:description" content="Het verhaal achter Remmerswaal Security: waarom het MKB hetzelfde securityniveau verdient als grote organisaties, zonder overhead en zonder jargon." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://remmerswaal-security.nl/over-ons.html" />
-  <meta property="og:locale" content="nl_NL" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Over ons | Remmerswaal Security</title>
+<meta name="description" content="Het verhaal achter Remmerswaal Security: waarom het MKB hetzelfde securityniveau verdient als grote organisaties, zonder overhead en zonder jargon." />
+<meta property="og:title" content="Over ons | Remmerswaal Security" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="nl_NL" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap');
+@font-face{font-family:'Clash Grotesk';src:url('./fonts/ClashGrotesk-Variable.woff2') format('woff2');font-weight:200 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url('./fonts/Switzer-Variable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Switzer',sans-serif;background:#070B16;color:#EAF0FB}
+.wrap{max-width:1240px;margin:0 auto;padding:0 48px}
+h1,h2,h3{font-family:'Clash Grotesk',sans-serif;margin:0;letter-spacing:-.02em;line-height:1.08}
+p{margin:0}
+a{text-decoration:none;color:inherit}
+.mono{font-family:'IBM Plex Mono',monospace}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:'Clash Grotesk',sans-serif;font-weight:600;font-size:15px;padding:13px 22px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:transform .12s ease,background .15s ease,border-color .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btnP{background:#3B82F6;color:#fff}
+.btnP:hover{background:#5A97FF}
+.btnG{background:transparent;color:#EAF0FB;border-color:#27384F}
+.btnG:hover{border-color:#27E3A4;color:#27E3A4}
+.navlink{font-size:15px;color:#A8B6CE;transition:color .15s ease}
+.navlink:hover{color:#fff}
+.navlink.active{color:#27E3A4}
+.card{background:#101A2D;border:1px solid #1C2940;border-radius:16px}
+.chip{font-family:'IBM Plex Mono',monospace;font-size:12px;padding:3px 9px;border-radius:6px;font-weight:500}
+.seclabel{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#27E3A4;letter-spacing:.16em;text-transform:uppercase}
+@media(max-width:820px){.wrap{padding:0 24px}}
+
+</style>
 </head>
 <body>
-
-<!-- NAV -->
-<nav>
-  <a href="index.html" class="nav-logo">Remmerswaal<span>.</span>Security</a>
-  <ul class="nav-links">
-    <li><a href="over-ons.html" class="is-active">Over ons</a></li>
-    <li><a href="partner.html">Partners</a></li>
-    <li><a href="pakketten.html">Pakketten</a></li>
-    <li><a href="index.html#hoe">Werkwijze</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-  <a href="contact.html" class="nav-cta">Vrijblijvend gesprek</a>
-</nav>
-
-<!-- PAGE HERO -->
-<div class="page-hero">
-  <div class="hero-tag">Over ons</div>
-  <h1>Eerlijk, direct,<br/>geen onzin.</h1>
-  <p class="hero-sub">
-    Remmerswaal Security is geen adviesbureau met tientallen consultants. Het is één iemand die dit dagelijks doet, met een kleine klantenkring en grote betrokkenheid.
-  </p>
-</div>
-
-<!-- OVER -->
-<section class="over" style="padding-top: 0; border-top: none;">
-  <div class="container">
-    <div class="over-inner">
-      <div class="over-text">
-        <p>
-          Grote organisaties hebben een eigen securityteam dat dagelijks kwetsbaarheden opspoort en verhelpt. De meeste MKB-bedrijven hebben niemand die dat doet. Dat gat is de reden dat Remmerswaal Security bestaat.
-        </p>
-        <p>
-          Mijn achtergrond ligt in <strong>vulnerability management</strong>: dagelijks kwetsbaarheden analyseren, prioriteren en verhelpen in professionele omgevingen. Ik heb gewerkt in een operations center, waar monitoring en incidentafhandeling in mission-critical infrastructuur de norm zijn, en in streng beveiligde overheids-IT-omgevingen waar fouten geen optie zijn.
-        </p>
-        <p>
-          Remmerswaal Security is opgericht omdat kleinere organisaties, met name advocatenkantoren en andere kantoren met vertrouwelijke gegevens tot 25 medewerkers, toegang verdienen tot hetzelfde niveau van securityanalyse als grote organisaties. Zonder de overhead van een groot adviesbureau, zonder onnodig jargon, en met een rapport dat u daadwerkelijk iets zegt.
-        </p>
-        <p>
-          Ik werk bewust met een beperkt aantal klanten tegelijk. Dat betekent dat u geen ticketnummer bent in een wachtrij, maar een klant wiens omgeving ik ken. Ik doe geen dure praatjes, ik geef u duidelijkheid: wat er speelt, hoe ernstig het is, en wat u eraan doet.
-        </p>
-        <div class="over-quote">
-          <p>"Ik doe geen dure praatjes, ik geef u duidelijkheid. Uw aanvalsvlak analyseren is voor mij geen theoretische oefening, het is wat ik dagelijks doe."</p>
-          <cite>Robin Remmerswaal, oprichter Remmerswaal Security</cite>
-        </div>
+<div style="width:100%;overflow:hidden">
+<header style="width:100%;border-bottom:1px solid #121D30;background:rgba(7,11,22,.9)">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;height:74px">
+    <a href="index.html" style="display:flex;align-items:center;gap:11px"><span aria-hidden="true" style="width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#3B82F6,#27E3A4);display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.5-8 11-4.6-2.5-8-6-8-11V5l8-3z" stroke="#070B16" stroke-width="2.2" stroke-linejoin="round"/></svg></span><span style="font-family:'Clash Grotesk',sans-serif;font-weight:700;font-size:18px">Remmerswaal<span style="color:#27E3A4"> Security</span></span></a>
+    <nav style="display:flex;align-items:center;gap:28px;flex-wrap:wrap">
+      <a class="navlink active" href="over-ons.html">Over ons</a>
+      <a class="navlink" href="partner.html">Partners</a>
+      <a class="navlink" href="pakketten.html">Pakketten</a>
+      <a class="navlink" href="index.html#werkwijze">Werkwijze</a>
+      <a class="navlink" href="contact.html">Contact</a>
+      <a class="btn btnP" href="contact.html">Vrijblijvend gesprek</a>
+    </nav>
+  </div>
+</header>
+<section style="width:100%;background:radial-gradient(900px 440px at 72% -10%,rgba(59,130,246,.15),transparent 60%),radial-gradient(640px 360px at 8% 10%,rgba(39,227,164,.08),transparent 55%),#070B16">
+  <div class="wrap" style="padding-top:72px;padding-bottom:56px">
+    <span class="chip" style="background:rgba(39,227,164,.12);color:#27E3A4;border:1px solid rgba(39,227,164,.3)">OVER ONS</span>
+    <h1 style="font-size:52px;margin:20px 0 0;font-weight:700">Eerlijk, direct,<br>geen onzin.</h1>
+    <p style="font-size:19px;line-height:1.55;color:#AAB7CE;margin-top:18px;max-width:680px">Remmerswaal Security is geen adviesbureau met tientallen consultants. Het is &eacute;&eacute;n iemand die dit dagelijks doet, met een kleine klantenkring en grote betrokkenheid.</p>
+    
+  </div>
+</section>
+<section style="width:100%;padding:72px 0;border-top:1px solid #121D30">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+    <div style="flex:1.3 1 460px;min-width:0;display:flex;flex-direction:column;gap:20px">
+      <p style="color:#C6D2E6;font-size:17px;line-height:1.7">Grote organisaties hebben een eigen securityteam dat dagelijks kwetsbaarheden opspoort en verhelpt. De meeste MKB-bedrijven hebben niemand die dat doet. Dat gat is de reden dat Remmerswaal Security bestaat.</p>
+      <p style="color:#C6D2E6;font-size:17px;line-height:1.7">Mijn achtergrond ligt in <strong style="color:#fff">vulnerability management</strong>: dagelijks kwetsbaarheden analyseren, prioriteren en verhelpen in professionele omgevingen. Ik heb gewerkt in een operations center, waar monitoring en incidentafhandeling in mission-critical infrastructuur de norm zijn, en in streng beveiligde overheids-IT-omgevingen waar fouten geen optie zijn.</p>
+      <p style="color:#C6D2E6;font-size:17px;line-height:1.7">Remmerswaal Security is opgericht omdat kleinere organisaties, met name advocatenkantoren en andere kantoren met vertrouwelijke gegevens tot 25 medewerkers, toegang verdienen tot hetzelfde niveau van securityanalyse als grote organisaties. Zonder de overhead van een groot adviesbureau, zonder onnodig jargon, en met een rapport dat je daadwerkelijk iets zegt.</p>
+      <p style="color:#C6D2E6;font-size:17px;line-height:1.7">Ik werk bewust met een beperkt aantal klanten tegelijk. Dat betekent dat je geen ticketnummer bent in een wachtrij, maar een klant wiens omgeving ik ken. Ik doe geen dure praatjes, ik geef je duidelijkheid: wat er speelt, hoe ernstig het is, en wat je eraan doet.</p>
+      <div class="card" style="padding:28px;background:#0C1322;border-left:3px solid #27E3A4;margin-top:6px">
+        <p style="color:#EAF0FB;font-size:18px;line-height:1.6;font-style:italic">&ldquo;Ik doe geen dure praatjes, ik geef je duidelijkheid. Je aanvalsvlak analyseren is voor mij geen theoretische oefening, het is wat ik dagelijks doe.&rdquo;</p>
+        <div class="mono" style="color:#8A99B5;font-size:13px;margin-top:14px">Robin Remmerswaal &middot; oprichter Remmerswaal Security</div>
       </div>
-      <div class="over-credentials">
-        <div class="credential">
-          <div class="credential-icon">VM</div>
-          <div class="credential-body">
-            <h4>Vulnerability management</h4>
-            <p>Dagelijks kwetsbaarheden analyseren, prioriteren en verhelpen in professionele omgevingen.</p>
-          </div>
-        </div>
-        <div class="credential">
-          <div class="credential-icon">OC</div>
-          <div class="credential-body">
-            <h4>Operations center</h4>
-            <p>Monitoring en incidentafhandeling in mission-critical infrastructuur.</p>
-          </div>
-        </div>
-        <div class="credential">
-          <div class="credential-icon">IT</div>
-          <div class="credential-body">
-            <h4>Overheids-IT</h4>
-            <p>Werken in streng beveiligde omgevingen waar fouten geen optie zijn.</p>
-          </div>
-        </div>
-        <div class="credential">
-          <div class="credential-icon">↗</div>
-          <div class="credential-body">
-            <h4>Tooling</h4>
-            <p>Tenable, Greenbone/OpenVAS, Linux, containers.</p>
-          </div>
-        </div>
-      </div>
+    </div>
+    <div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:14px">
+      <div class="card" style="padding:22px;display:flex;gap:16px;align-items:flex-start"><div class="mono" style="flex:none;width:42px;height:42px;border-radius:10px;background:#0C1322;border:1px solid #1C2940;color:#27E3A4;display:flex;align-items:center;justify-content:center;font-size:13px">VM</div><div><h3 style="font-size:17px">Vulnerability management</h3><p style="color:#9AA8C2;font-size:14px;margin-top:6px;line-height:1.55">Dagelijks kwetsbaarheden analyseren, prioriteren en verhelpen in professionele omgevingen.</p></div></div>
+      <div class="card" style="padding:22px;display:flex;gap:16px;align-items:flex-start"><div class="mono" style="flex:none;width:42px;height:42px;border-radius:10px;background:#0C1322;border:1px solid #1C2940;color:#27E3A4;display:flex;align-items:center;justify-content:center;font-size:13px">OC</div><div><h3 style="font-size:17px">Operations center</h3><p style="color:#9AA8C2;font-size:14px;margin-top:6px;line-height:1.55">Monitoring en incidentafhandeling in mission-critical infrastructuur.</p></div></div>
+      <div class="card" style="padding:22px;display:flex;gap:16px;align-items:flex-start"><div class="mono" style="flex:none;width:42px;height:42px;border-radius:10px;background:#0C1322;border:1px solid #1C2940;color:#27E3A4;display:flex;align-items:center;justify-content:center;font-size:13px">IT</div><div><h3 style="font-size:17px">Overheids-IT</h3><p style="color:#9AA8C2;font-size:14px;margin-top:6px;line-height:1.55">Werken in streng beveiligde omgevingen waar fouten geen optie zijn.</p></div></div>
+      <div class="card" style="padding:22px;display:flex;gap:16px;align-items:flex-start"><div class="mono" style="flex:none;width:42px;height:42px;border-radius:10px;background:#0C1322;border:1px solid #1C2940;color:#27E3A4;display:flex;align-items:center;justify-content:center;font-size:18px">&#8599;</div><div><h3 style="font-size:17px">Tooling</h3><p style="color:#9AA8C2;font-size:14px;margin-top:6px;line-height:1.55">Tenable, Greenbone/OpenVAS, Linux, containers.</p></div></div>
     </div>
   </div>
 </section>
-
-<!-- CTA -->
-<section class="contact">
-  <div class="container" style="text-align:center;">
-    <div class="section-tag" style="justify-content:center;">Volgende stap</div>
-    <h2>Eens kennismaken?</h2>
-    <p class="section-intro" style="margin-left:auto; margin-right:auto;">Plan een vrijblijvend gesprek: geen verkooppraatje, gewoon een eerlijk beeld van uw situatie.</p>
-    <div class="hero-actions" style="justify-content:center;">
-      <a href="contact.html" class="btn-primary">Vrijblijvend gesprek</a>
-      <a href="pakketten.html" class="btn-ghost">Bekijk pakketten →</a>
+<section style="width:100%;background:radial-gradient(760px 380px at 50% 0%,rgba(39,227,164,.12),transparent 60%),#070B16;border-top:1px solid #121D30">
+  <div class="wrap" style="text-align:center;padding:84px 48px">
+    <div class="seclabel">Volgende stap</div>
+    <h2 style="font-size:36px;font-weight:700;margin-top:14px">Eens kennismaken?</h2>
+    <p style="color:#9AA8C2;font-size:18px;margin-top:14px;max-width:640px;margin-left:auto;margin-right:auto">Plan een vrijblijvend gesprek: geen verkooppraatje, gewoon een eerlijk beeld van je situatie.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px">
+      <a class="btn btnP" href="contact.html">Vrijblijvend gesprek</a>
+      <a class="btn btnG" href="pakketten.html">Bekijk pakketten &rarr;</a>
     </div>
   </div>
 </section>
-
-<!-- FOOTER -->
-<footer>
-  <span class="footer-logo">Remmerswaal<span>.</span>Security</span>
-  <p>© 2026 Remmerswaal Security · Roosendaal · KVK: [KVK-NUMMER] · Btw-id: [BTW-NUMMER] · <a href="privacyverklaring.html" style="color:var(--muted);">Privacyverklaring</a> · <a href="algemene-voorwaarden.html" style="color:var(--muted);">Algemene voorwaarden</a> · <a href="contact.html" style="color:var(--muted);">Contact</a></p>
+<footer style="width:100%;border-top:1px solid #121D30;background:#0A0F1C">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:26px 48px;color:#6E7D97;font-size:14px">
+    <span style="font-family:'Clash Grotesk',sans-serif;font-weight:700;color:#EAF0FB">Remmerswaal Security</span>
+    <div style="display:flex;gap:22px;flex-wrap:wrap">
+      <a class="navlink" href="privacyverklaring.html">Privacyverklaring</a>
+      <a class="navlink" href="algemene-voorwaarden.html">Algemene voorwaarden</a>
+      <a class="navlink" href="contact.html">Contact</a>
+    </div>
+    <span class="mono" style="font-size:12px">Roosendaal &middot; West-Brabant &middot; NL</span>
+  </div>
 </footer>
-
+</div>
 </body>
 </html>
